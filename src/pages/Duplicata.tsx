@@ -173,7 +173,7 @@ const Duplicata = () => {
               <Button 
                 className="w-full py-6 text-lg"
                 disabled={!hasFiles}
-                onClick={() => navigate('/services/carte-grise/duplicata/paiement')}
+                onClick={() => navigate('/services/carte-grise/duplicata/confirmation')}
               >
                 Envoyer mes documents
               </Button>
