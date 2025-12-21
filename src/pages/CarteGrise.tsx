@@ -108,13 +108,16 @@ const CarteGrise = () => {
         <section className="py-12 md:py-16">
           <div className="container">
             <div className="max-w-4xl mx-auto">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 items-start">
                 {procedures.map((procedure, index) => (
                   <div
-                    key={index}
+                    key={procedure.link}
                     className="group bg-card border-2 border-border rounded-2xl p-6 text-left hover:border-primary hover:shadow-lg transition-all duration-300 animate-fade-up cursor-pointer"
                     style={{ animationDelay: `${index * 100}ms` }}
-                    onClick={() => toggleCard(index)}
+                    onClick={(e) => {
+                      console.log("[CarteGrise] click procedure", { index, title: procedure.title, target: (e.target as HTMLElement)?.tagName });
+                      toggleCard(index);
+                    }}
                   >
                     <div className="flex items-start gap-4">
                       <div className="w-12 h-12 shrink-0 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 group-hover:scale-110 transition-all duration-300">
@@ -164,7 +167,7 @@ const CarteGrise = () => {
               <h2 className="text-xl md:text-2xl font-bold text-foreground text-center mb-8">
                 Pour les professionnels de l'automobile
               </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 items-start">
                 {proProcedures.map((procedure, index) => (
                   <div
                     key={index}
