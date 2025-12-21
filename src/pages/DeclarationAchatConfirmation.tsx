@@ -86,7 +86,7 @@ const DeclarationAchatConfirmation = () => {
             </div>
 
             {/* Phone and Email section */}
-            <div className="space-y-4 p-5 bg-card border-2 border-primary/20 rounded-xl mb-6">
+            <div className="space-y-4 p-5 bg-card rounded-xl mb-6">
               <p className="text-sm text-foreground leading-relaxed">
                 Mettez votre numéro de téléphone pour que l'on puisse vous recontacter si un document bloque.
               </p>
@@ -102,6 +102,10 @@ const DeclarationAchatConfirmation = () => {
                   required
                 />
               </div>
+              
+              <p className="text-sm text-foreground leading-relaxed pt-2">
+                Nous avons besoin de votre adresse mail pour vous envoyer votre déclaration d'achat.
+              </p>
               
               <div className="space-y-2">
                 <Label htmlFor="email">Adresse email <span className="text-destructive">*</span></Label>
