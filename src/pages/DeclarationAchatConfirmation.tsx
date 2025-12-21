@@ -59,7 +59,7 @@ const DeclarationAchatConfirmation = () => {
               <p className="text-sm text-primary font-medium mb-4">
                 Cette signature est obligatoire et ne prend que quelques secondes.
               </p>
-              <Button className="w-full">
+              <Button>
                 Signer
               </Button>
             </div>
