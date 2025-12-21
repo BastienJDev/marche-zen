@@ -332,6 +332,22 @@ export const FAQSection = () => {
             </p>
           </div>
 
+          {/* FranceConnect notice */}
+          <div className="text-center mb-10 p-6 bg-background rounded-xl animate-fade-up">
+            <p className="text-foreground font-medium mb-3">
+              Certaines démarches nécessitent une connexion via FranceConnect.
+            </p>
+            <p className="text-muted-foreground mb-2">
+              Pour des raisons de sécurité, nous ne demandons jamais vos identifiants personnels.
+            </p>
+            <p className="text-muted-foreground mb-2">
+              Le client effectue lui-même la connexion FranceConnect lorsque cela est nécessaire.
+            </p>
+            <p className="text-muted-foreground">
+              Nous l'accompagnons ensuite pour la suite de la démarche.
+            </p>
+          </div>
+
           {/* Section header */}
           <div className="text-center mb-10 pt-10 animate-fade-up">
             <h3 className="text-xl md:text-2xl font-bold text-foreground mb-3">
