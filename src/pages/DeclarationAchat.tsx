@@ -22,6 +22,11 @@ const requiredDocuments: DocumentItem[] = [
     Icon: FileCheck,
   },
   {
+    title: "Kbis de moins de 6 mois",
+    description: "Extrait Kbis de votre entreprise datant de moins de 6 mois",
+    Icon: FileText,
+  },
+  {
     title: "Carte d'identité du professionnel (recto et verso)",
     description: "Ce document est utilisé uniquement pour la réalisation de votre démarche administrative.",
     Icon: CreditCard,
