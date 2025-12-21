@@ -181,13 +181,30 @@ const CarteGrise = () => {
                     </div>
                     
                     {/* Expanded content */}
-                    <div className={`overflow-hidden transition-all duration-300 ${expandedProCard === index ? 'max-h-96 mt-4 pt-4 border-t border-border' : 'max-h-0'}`}>
+                    <div className={`overflow-hidden transition-all duration-300 ${expandedProCard === index ? 'max-h-[500px] mt-4 pt-4 border-t border-border' : 'max-h-0'}`}>
                       <div className="space-y-3 text-sm">
-                        <p className="font-semibold text-primary">Coût du service : 29,90 €</p>
-                        <p className="text-muted-foreground text-xs">(hors taxes et redevances liées à la carte grise, fixées par l'État)</p>
-                        <p className="text-foreground">Nous nous occupons de toutes les démarches administratives pour vous.</p>
-                        <p className="text-foreground">Vous recevez un document provisoire vous permettant de circuler sous 24 heures.</p>
-                        <p className="text-foreground">La carte grise définitive est ensuite envoyée à votre domicile sous 5 à 7 jours.</p>
+                        {procedure.title === "Déclaration d'achat" ? (
+                          <>
+                            <p className="font-semibold text-primary">Coût de la démarche : 14,99 €</p>
+                            <div className="mt-3">
+                              <p className="font-medium text-foreground mb-2">Notre rôle pour cette démarche</p>
+                              <p className="text-foreground mb-2">Nous agissons comme intermédiaire :</p>
+                              <ul className="list-disc list-inside text-foreground space-y-1 ml-2">
+                                <li>vous nous transmettez vos documents,</li>
+                                <li>nous transmettons votre demande à un professionnel habilité,</li>
+                                <li>une fois la démarche effectuée, nous vous envoyons votre déclaration d'achat par email.</li>
+                              </ul>
+                            </div>
+                          </>
+                        ) : (
+                          <>
+                            <p className="font-semibold text-primary">Coût du service : 29,90 €</p>
+                            <p className="text-muted-foreground text-xs">(hors taxes et redevances liées à la carte grise, fixées par l'État)</p>
+                            <p className="text-foreground">Nous nous occupons de toutes les démarches administratives pour vous.</p>
+                            <p className="text-foreground">Vous recevez un document provisoire vous permettant de circuler sous 24 heures.</p>
+                            <p className="text-foreground">La carte grise définitive est ensuite envoyée à votre domicile sous 5 à 7 jours.</p>
+                          </>
+                        )}
                         <Link
                           to={procedure.link}
                           className="inline-block mt-2 bg-primary text-primary-foreground px-4 py-2 rounded-lg font-medium hover:bg-primary/90 transition-colors"
