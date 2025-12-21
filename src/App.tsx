@@ -7,6 +7,7 @@ import Index from "./pages/Index";
 import Services from "./pages/Services";
 import CarteGrise from "./pages/CarteGrise";
 import ChangementTitulaire from "./pages/ChangementTitulaire";
+import DeclarationAchat from "./pages/DeclarationAchat";
 import PaiementAccompagnement from "./pages/PaiementAccompagnement";
 import NotFound from "./pages/NotFound";
 
@@ -24,6 +25,7 @@ const App = () => (
           <Route path="/services/carte-grise" element={<CarteGrise />} />
           <Route path="/services/carte-grise/changement-titulaire" element={<ChangementTitulaire />} />
           <Route path="/services/carte-grise/changement-titulaire/paiement" element={<PaiementAccompagnement />} />
+          <Route path="/services/carte-grise/declaration-achat" element={<DeclarationAchat />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
