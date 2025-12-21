@@ -147,6 +147,13 @@ const CarteGrise = () => {
                             <p className="font-medium text-foreground">Nous pouvons vous aider :</p>
                             <p className="text-foreground">Vous nous envoyez vos documents et nous les transmettons à un professionnel habilité afin que la vente soit bien enregistrée et que le véhicule soit rattaché au nouveau propriétaire.</p>
                           </>
+                        ) : procedure.title === "Vous avez perdu votre carte grise" ? (
+                          <>
+                            <p className="font-semibold text-primary">Coût du service : 49,99 €</p>
+                            <p className="text-foreground">Si vous avez perdu votre carte grise</p>
+                            <p className="text-foreground">Nous pouvons réaliser la demande auprès de la préfecture afin que vous receviez une nouvelle carte grise directement à votre domicile.</p>
+                            <p className="text-foreground">👉 Vous n'aurez pas à repayer le prix de votre carte grise, seuls les frais de démarche s'appliquent.</p>
+                          </>
                         ) : (
                           <>
                             <p className="font-semibold text-primary">Coût du service : 29,90 €</p>
