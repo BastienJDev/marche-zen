@@ -83,13 +83,14 @@ const DeclarationAchatConfirmation = () => {
 
               {wantsEmailLink && (
                 <div className="space-y-2 pt-2">
-                  <Label htmlFor="email">Adresse email</Label>
+                  <Label htmlFor="email">Adresse email <span className="text-destructive">*</span></Label>
                   <Input
                     id="email"
                     type="email"
                     placeholder="votre@email.com"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
+                    required
                   />
                 </div>
               )}
