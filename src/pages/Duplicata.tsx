@@ -12,13 +12,20 @@ interface DocumentItem {
 
 const requiredDocuments: DocumentItem[] = [
   {
-    title: "Carte d'identité (recto et verso)",
-    description: "Ce document est utilisé uniquement pour la réalisation de votre démarche administrative.",
+    title: "Votre pièce d'identité",
     Icon: CreditCard,
   },
   {
-    title: "Justificatif de domicile",
-    description: "Facture de moins de 6 mois (électricité, gaz, eau, internet, téléphone fixe).",
+    title: "Un justificatif de domicile (moins de 6 mois)",
+    description: "Ce document nous permet de confirmer votre adresse. Vous pouvez nous envoyer une facture d'électricité (EDF), de gaz, d'eau, de téléphone, ou un avis d'imposition. C'est à cette adresse que votre carte grise sera envoyée.",
+    Icon: FileText,
+  },
+  {
+    title: "Votre permis de conduire",
+    Icon: CreditCard,
+  },
+  {
+    title: "L'attestation d'assurance du véhicule concerné",
     Icon: FileText,
   },
 ];
@@ -62,10 +69,13 @@ const Duplicata = () => {
                 Vous avez perdu votre carte grise
               </h1>
               <p className="text-muted-foreground mb-4">
-                Nous pouvons réaliser la demande auprès de la préfecture afin que vous receviez une nouvelle carte grise directement à votre domicile.
+                Pour que nous puissions lancer la démarche auprès de la préfecture et permettre l'envoi de votre carte grise à votre domicile, merci de nous transmettre les documents ci-dessous.
               </p>
               <p className="text-muted-foreground mb-4">
-                👉 Vous n'aurez pas à repayer le prix de votre carte grise, seuls les frais de démarche s'appliquent.
+                Cette démarche doit être réalisée uniquement par le propriétaire du véhicule.
+              </p>
+              <p className="text-muted-foreground mb-4">
+                La signature de la personne concernée est obligatoire pour finaliser la demande.
               </p>
               <p className="text-primary font-medium">
                 Veuillez préparer les documents suivants :
