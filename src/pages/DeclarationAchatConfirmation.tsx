@@ -66,9 +66,12 @@ const DeclarationAchatConfirmation = () => {
                 className="mt-0.5"
               />
               <label htmlFor="createAccount" className="cursor-pointer">
-                <span className="font-medium text-foreground">
-                  Si vous cochez cette case, un compte professionnel sera créé automatiquement.
-                </span>
+                <div className="flex items-center gap-2 mb-1">
+                  <span className="font-medium text-foreground">
+                    Si vous cochez cette case, un compte professionnel sera créé automatiquement.
+                  </span>
+                  <span className="text-xs text-muted-foreground italic">(optionnel)</span>
+                </div>
                 <p className="text-sm text-muted-foreground mt-2">
                   Cela vous permettra, pour vos prochaines déclarations d'achat, de ne plus renvoyer votre Kbis et votre pièce d'identité.
                 </p>
