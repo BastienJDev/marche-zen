@@ -48,10 +48,9 @@ const DeclarationAchatConfirmation = () => {
               </p>
             </div>
 
-            {/* Phone and Email section */}
             <div className="space-y-4 p-5 bg-card border-2 border-primary/20 rounded-xl mb-6">
               <p className="text-sm text-foreground leading-relaxed">
-                Mettez votre numéro de téléphone pour qu'un professionnel puisse vous rappeler pour vous envoyer le lien de paiement pour payer les frais de votre carte grise
+                Mettez votre numéro de téléphone pour que l'on puisse vous recontacter si un document bloque.
               </p>
               
               <div className="space-y-2">
