@@ -17,7 +17,7 @@ const requiredDocuments: DocumentItem[] = [
     Icon: FileText,
   },
   {
-    title: "Certificat de vente",
+    title: "Certificat de cession",
     description: "Le document que vous avez rempli avec le vendeur lors de l'achat du véhicule",
     Icon: FileCheck,
   },
