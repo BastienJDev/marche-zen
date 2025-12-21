@@ -1,0 +1,115 @@
+import { useState } from "react";
+import { Header } from "@/components/Header";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Checkbox } from "@/components/ui/checkbox";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { CreditCard, Shield } from "lucide-react";
+
+const DuplicataPaiement = () => {
+  const [accepted, setAccepted] = useState(false);
+  const [authorizeData, setAuthorizeData] = useState(false);
+  const [phoneNumber, setPhoneNumber] = useState("");
+  const [email, setEmail] = useState("");
+
+  return (
+    <div className="min-h-screen bg-background">
+      <Header />
+      
+      <main className="container mx-auto px-4 py-8 max-w-2xl">
+        <Card className="shadow-lg">
+          <CardHeader className="text-center pb-4">
+            <div className="mx-auto w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+              <CreditCard className="w-8 h-8 text-primary" />
+            </div>
+            <CardTitle className="text-2xl">
+              Paiement des frais d'accompagnement – 49,99 €
+            </CardTitle>
+          </CardHeader>
+          
+          <CardContent className="space-y-6">
+            <div className="bg-muted/50 rounded-lg p-4">
+              <p className="text-foreground/80 leading-relaxed">
+                Ces frais correspondent à notre service d'assistance administrative, incluant la vérification et la transmission de vos documents à un professionnel habilité, et l'accompagnement jusqu'à la réalisation complète de la démarche.
+              </p>
+            </div>
+
+            <div className="space-y-4 p-4 bg-muted/30 rounded-lg">
+              <div className="space-y-2">
+                <Label htmlFor="email">Adresse email <span className="text-destructive">*</span></Label>
+                <Input
+                  id="email"
+                  type="email"
+                  placeholder="votre@email.com"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  required
+                />
+                <p className="text-xs text-muted-foreground">
+                  Votre adresse email est nécessaire pour vous envoyer les documents provisoires et le suivi de votre démarche.
+                </p>
+              </div>
+              
+              <div className="space-y-2">
+                <Label htmlFor="phone">Numéro de téléphone <span className="text-destructive">*</span></Label>
+                <Input
+                  id="phone"
+                  type="tel"
+                  placeholder="06 12 34 56 78"
+                  value={phoneNumber}
+                  onChange={(e) => setPhoneNumber(e.target.value)}
+                  required
+                />
+                <p className="text-xs text-muted-foreground">
+                  Votre numéro de téléphone nous permet de vous contacter rapidement uniquement si un document est manquant ou illisible.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-start space-x-3 p-4 bg-muted/30 rounded-lg">
+              <Checkbox 
+                id="authorize" 
+                checked={authorizeData}
+                onCheckedChange={(checked) => setAuthorizeData(checked === true)}
+              />
+              <label 
+                htmlFor="authorize" 
+                className="text-sm leading-relaxed cursor-pointer"
+              >
+                J'autorise demarcheenligne.fr à collecter et transmettre mes documents à un professionnel habilité afin de réaliser la démarche demandée.
+              </label>
+            </div>
+
+            <div className="flex items-start space-x-3 p-4 bg-muted/30 rounded-lg">
+              <Checkbox 
+                id="accept" 
+                checked={accepted}
+                onCheckedChange={(checked) => setAccepted(checked === true)}
+              />
+              <label 
+                htmlFor="accept" 
+                className="text-sm leading-relaxed cursor-pointer"
+              >
+                J'ai compris que le paiement concerne les frais d'accompagnement pour la demande de duplicata de ma carte grise.
+              </label>
+            </div>
+
+            <div className="pt-4">
+              <Button className="w-full" size="lg" disabled={!accepted || !authorizeData || !phoneNumber || !email}>
+                Procéder au paiement – 49,99 €
+              </Button>
+            </div>
+
+            <div className="flex items-center justify-center gap-2 text-xs text-muted-foreground">
+              <Shield className="w-4 h-4" />
+              <span>Paiement sécurisé</span>
+            </div>
+          </CardContent>
+        </Card>
+      </main>
+    </div>
+  );
+};
+
+export default DuplicataPaiement;

@@ -12,6 +12,8 @@ import DeclarationAchatConfirmation from "./pages/DeclarationAchatConfirmation";
 import PaiementAccompagnement from "./pages/PaiementAccompagnement";
 import EnregistrerVente from "./pages/EnregistrerVente";
 import EnregistrerVentePaiement from "./pages/EnregistrerVentePaiement";
+import Duplicata from "./pages/Duplicata";
+import DuplicataPaiement from "./pages/DuplicataPaiement";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -32,6 +34,8 @@ const App = () => (
           <Route path="/services/carte-grise/declaration-achat/confirmation" element={<DeclarationAchatConfirmation />} />
           <Route path="/services/carte-grise/enregistrer-vente" element={<EnregistrerVente />} />
           <Route path="/services/carte-grise/enregistrer-vente/paiement" element={<EnregistrerVentePaiement />} />
+          <Route path="/services/carte-grise/duplicata" element={<Duplicata />} />
+          <Route path="/services/carte-grise/duplicata/paiement" element={<DuplicataPaiement />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
