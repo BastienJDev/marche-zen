@@ -67,14 +67,17 @@ const DeclarationAchat = () => {
               <h1 className="text-2xl md:text-3xl font-bold text-foreground mb-3">
                 Déclaration d'achat
               </h1>
-              <p className="text-primary font-medium mb-2">
-                Veuillez préparer les documents suivants :
+              <p className="text-muted-foreground mb-2">
+                Nous intervenons en tant qu'intermédiaire pour réaliser votre déclaration d'achat.
               </p>
-              <p className="text-muted-foreground">
-                Prenez des photos avec votre téléphone ou téléchargez vos fichiers.
+              <p className="text-muted-foreground mb-2">
+                Vous trouverez ci-dessous la liste des documents à nous envoyer.
               </p>
-              <p className="text-muted-foreground">
-                Vous pourrez les envoyer tous en une seule fois.
+              <p className="text-muted-foreground mb-2">
+                Dès réception de vos documents, nous transmettons votre demande à un professionnel habilité.
+              </p>
+              <p className="text-primary font-medium">
+                Vous recevez votre déclaration d'achat le jour même par email.
               </p>
             </div>
 
