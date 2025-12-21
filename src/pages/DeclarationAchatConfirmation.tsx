@@ -59,9 +59,11 @@ const DeclarationAchatConfirmation = () => {
               <p className="text-sm text-primary font-medium mb-4">
                 Cette signature est obligatoire et ne prend que quelques secondes.
               </p>
-              <Button>
-                Signer
-              </Button>
+              <div className="flex justify-center">
+                <Button>
+                  Signer
+                </Button>
+              </div>
             </div>
 
             {/* Create account checkbox */}
