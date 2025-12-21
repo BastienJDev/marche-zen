@@ -31,9 +31,7 @@ const EnregistrerVentePaiement = () => {
           <CardContent className="space-y-6">
             <div className="bg-muted/50 rounded-lg p-4">
               <p className="text-foreground/80 leading-relaxed">
-                Ces frais correspondent à notre service d'assistance administrative : 
-                enregistrement de votre vente, vérification des documents et accompagnement 
-                jusqu'à la finalisation de votre démarche.
+                Ces frais correspondent à notre service d'assistance administrative, incluant la vérification et la transmission de vos documents à un professionnel habilité, et l'accompagnement jusqu'à la réalisation complète de la démarche.
               </p>
             </div>
 
