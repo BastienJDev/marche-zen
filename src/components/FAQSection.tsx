@@ -333,7 +333,7 @@ export const FAQSection = () => {
           </div>
 
           {/* FranceConnect notice */}
-          <div className="text-center mb-10 p-6 bg-background rounded-xl animate-fade-up">
+          <div className="text-center mb-10 p-6 animate-fade-up">
             <p className="text-foreground font-medium mb-3">
               Certaines démarches nécessitent une connexion via FranceConnect.
             </p>
