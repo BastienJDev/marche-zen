@@ -332,6 +332,23 @@ export const FAQSection = () => {
             </p>
           </div>
 
+          {/* Information notice */}
+          <div className="text-center mb-6 animate-fade-up">
+            <p className="text-foreground font-medium mb-4">
+              Selon la nature de votre demande, les démarches administratives sont réalisées :
+            </p>
+            <ul className="text-muted-foreground text-left max-w-xl mx-auto mb-4 space-y-2">
+              <li>• soit directement sur le site officiel de l'ANTS (Agence Nationale des Titres Sécurisés),</li>
+              <li>• soit par l'intermédiaire d'un professionnel habilité par le Ministère de l'Intérieur.</li>
+            </ul>
+            <p className="text-muted-foreground mb-4">
+              Dans tous les cas, demarcheenligne.fr intervient en tant que service privé d'assistance administrative : nous collectons les informations et documents nécessaires, préparons votre dossier et le transmettons à l'organisme ou au professionnel compétent afin que votre démarche soit réalisée correctement.
+            </p>
+            <p className="text-foreground font-medium">
+              👉 demarcheenligne.fr n'est pas affilié à l'ANTS.
+            </p>
+          </div>
+
           {/* Spacer */}
           <div className="h-24"></div>
 
