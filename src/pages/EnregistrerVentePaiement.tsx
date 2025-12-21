@@ -12,7 +12,6 @@ const EnregistrerVentePaiement = () => {
   const [authorizeData, setAuthorizeData] = useState(false);
   const [phoneNumber, setPhoneNumber] = useState("");
   const [email, setEmail] = useState("");
-  const [wantsEmailLink, setWantsEmailLink] = useState(false);
 
   return (
     <div className="min-h-screen bg-background">
@@ -39,9 +38,20 @@ const EnregistrerVentePaiement = () => {
             </div>
 
             <div className="space-y-4 p-4 bg-muted/30 rounded-lg">
-              <p className="text-sm text-foreground/80 leading-relaxed">
-                Mettez votre numéro de téléphone pour qu'un professionnel puisse vous rappeler pour confirmer l'enregistrement de votre vente
-              </p>
+              <div className="space-y-2">
+                <Label htmlFor="email">Adresse email <span className="text-destructive">*</span></Label>
+                <Input
+                  id="email"
+                  type="email"
+                  placeholder="votre@email.com"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  required
+                />
+                <p className="text-xs text-muted-foreground">
+                  Votre adresse email est nécessaire pour vous envoyer l'accusé d'enregistrement de la vente.
+                </p>
+              </div>
               
               <div className="space-y-2">
                 <Label htmlFor="phone">Numéro de téléphone <span className="text-destructive">*</span></Label>
@@ -53,34 +63,10 @@ const EnregistrerVentePaiement = () => {
                   onChange={(e) => setPhoneNumber(e.target.value)}
                   required
                 />
+                <p className="text-xs text-muted-foreground">
+                  Votre numéro de téléphone nous permet de vous contacter rapidement uniquement si un document est manquant ou illisible.
+                </p>
               </div>
-              
-              <div className="flex items-center space-x-3 pt-2">
-                <Checkbox 
-                  id="wantsEmail" 
-                  checked={wantsEmailLink}
-                  onCheckedChange={(checked) => setWantsEmailLink(checked === true)}
-                />
-                <label 
-                  htmlFor="wantsEmail" 
-                  className="text-sm cursor-pointer"
-                >
-                  Si vous souhaitez recevoir une confirmation par mail, cochez cette case <span className="text-muted-foreground italic">(optionnel)</span>
-                </label>
-              </div>
-
-              {wantsEmailLink && (
-                <div className="space-y-2 pt-2">
-                  <Label htmlFor="email">Adresse email</Label>
-                  <Input
-                    id="email"
-                    type="email"
-                    placeholder="votre@email.com"
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                  />
-                </div>
-              )}
             </div>
 
             <div className="space-y-4">
@@ -134,7 +120,7 @@ const EnregistrerVentePaiement = () => {
             </div>
 
             <div className="pt-4">
-              <Button className="w-full" size="lg" disabled={!accepted || !authorizeData || !phoneNumber}>
+              <Button className="w-full" size="lg" disabled={!accepted || !authorizeData || !phoneNumber || !email}>
                 Procéder au paiement – 29,99 €
               </Button>
             </div>
