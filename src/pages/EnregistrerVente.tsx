@@ -22,7 +22,12 @@ const requiredDocuments: DocumentItem[] = [
     Icon: FileCheck,
   },
   {
-    title: "Carte d'identité (recto et verso)",
+    title: "Carte d'identité du vendeur (recto et verso)",
+    description: "Ce document est utilisé uniquement pour la réalisation de votre démarche administrative.",
+    Icon: CreditCard,
+  },
+  {
+    title: "Carte d'identité de l'acheteur (recto et verso)",
     description: "Ce document est utilisé uniquement pour la réalisation de votre démarche administrative.",
     Icon: CreditCard,
   },
