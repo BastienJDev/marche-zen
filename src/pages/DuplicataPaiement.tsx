@@ -77,7 +77,7 @@ const DuplicataPaiement = () => {
                 htmlFor="authorize" 
                 className="text-sm leading-relaxed cursor-pointer"
               >
-                J'autorise demarcheenligne.fr à collecter et transmettre mes documents à un professionnel habilité afin de réaliser la démarche demandée.
+                J'autorise démarcheenligne.fr à transmettre mes documents et à effectuer les démarches administratives nécessaires pour mon compte, auprès de la préfecture ou d'un professionnel habilité.
               </label>
             </div>
 
