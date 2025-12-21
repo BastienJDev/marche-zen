@@ -44,6 +44,19 @@ const DeclarationAchatConfirmation = () => {
               </p>
             </div>
 
+            {/* Mandate notice */}
+            <div className="p-4 bg-primary/5 border border-primary/20 rounded-xl mb-6">
+              <p className="text-sm text-foreground mb-2">
+                Pour pouvoir réaliser la déclaration d'achat, un mandat est généré automatiquement.
+              </p>
+              <p className="text-sm text-foreground mb-2">
+                Il vous sera demandé de le signer électroniquement.
+              </p>
+              <p className="text-sm text-primary font-medium">
+                Cette signature est obligatoire et ne prend que quelques secondes.
+              </p>
+            </div>
+
             {/* Create account checkbox */}
             <div className="flex items-start gap-3 p-5 bg-card border-2 border-primary/20 rounded-xl mb-8">
               <Checkbox 
