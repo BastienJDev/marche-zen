@@ -150,10 +150,6 @@ const CarteGrise = () => {
                         ) : (
                           <>
                             <p className="font-semibold text-primary">Coût du service : 29,90 €</p>
-                            <p className="text-muted-foreground text-xs">(hors taxes et redevances liées à la carte grise, fixées par l'État)</p>
-                            <p className="text-foreground">Nous nous occupons de toutes les démarches administratives pour vous.</p>
-                            <p className="text-foreground">Vous recevez un document provisoire vous permettant de circuler sous 24 heures.</p>
-                            <p className="text-foreground">La carte grise définitive est ensuite envoyée à votre domicile sous 5 à 7 jours.</p>
                           </>
                         )}
                         <Link
