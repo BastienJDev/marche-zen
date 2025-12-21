@@ -350,7 +350,7 @@ export const FAQSection = () => {
           </div>
 
           {/* Spacer */}
-          <div className="h-24"></div>
+          <div className="h-32"></div>
 
           {/* Section header */}
           <div className="text-center mb-10 pt-10 animate-fade-up">
