@@ -332,27 +332,10 @@ export const FAQSection = () => {
             </p>
           </div>
 
-          {/* Information notice */}
-          <div className="text-center mb-6 mt-24 animate-fade-up">
-            <p className="text-foreground font-medium mb-4">
-              Coût du service : 14,99 €
-            </p>
-            <p className="text-muted-foreground mb-4">
-              (hors taxes et redevances liées à la carte grise, fixées par l'État)
-            </p>
-            <p className="text-muted-foreground mb-4">
-              Nous nous occupons de toutes les démarches administratives pour vous.
-            </p>
-            <p className="text-muted-foreground mb-4">
-              Vous recevez un document provisoire vous permettant de circuler sous 24 heures.
-            </p>
-            <p className="text-muted-foreground">
-              La carte grise définitive est ensuite envoyée à votre domicile sous 5 à 7 jours.
-            </p>
-          </div>
+
 
           {/* Section header */}
-          <div className="text-center mt-[350px] mb-10 animate-fade-up">
+          <div className="text-center mt-10 mb-10 animate-fade-up">
             <h3 className="text-xl md:text-2xl font-bold text-foreground mb-3">
               Questions fréquentes
             </h3>
