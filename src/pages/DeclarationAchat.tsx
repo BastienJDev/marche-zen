@@ -3,6 +3,7 @@ import { Header } from "@/components/Header";
 import { ArrowLeft, FileText, FileCheck, CreditCard, Upload, X } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
+import { Checkbox } from "@/components/ui/checkbox";
 
 interface DocumentItem {
   title: string;
@@ -36,6 +37,7 @@ const requiredDocuments: DocumentItem[] = [
 const DeclarationAchat = () => {
   const navigate = useNavigate();
   const [uploadedFiles, setUploadedFiles] = useState<File[]>([]);
+  const [createAccount, setCreateAccount] = useState(false);
 
   const handleFileUpload = (event: React.ChangeEvent<HTMLInputElement>) => {
     const files = event.target.files;
@@ -129,6 +131,25 @@ const DeclarationAchat = () => {
                   Cette signature est obligatoire et ne prend que quelques secondes.
                 </p>
               </div>
+            </div>
+
+            {/* Create account checkbox */}
+            <div className="flex items-start gap-3 p-4 bg-card border border-border rounded-xl mb-6">
+              <Checkbox 
+                id="createAccount" 
+                checked={createAccount}
+                onCheckedChange={(checked) => setCreateAccount(checked === true)}
+                className="mt-0.5"
+              />
+              <label htmlFor="createAccount" className="text-sm cursor-pointer">
+                <span className="font-medium text-foreground">Si vous cochez cette case, un compte professionnel sera créé automatiquement.</span>
+                <p className="text-muted-foreground mt-1">
+                  Cela vous permettra, pour vos prochaines déclarations d'achat, de ne plus renvoyer votre Kbis et votre pièce d'identité.
+                </p>
+                <p className="text-muted-foreground mt-1">
+                  Il vous suffira alors de nous envoyer la carte grise et le certificat de vente.
+                </p>
+              </label>
             </div>
 
             {/* Upload zone */}
