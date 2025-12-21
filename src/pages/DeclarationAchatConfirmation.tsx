@@ -56,9 +56,12 @@ const DeclarationAchatConfirmation = () => {
               <p className="text-sm text-foreground mb-2">
                 Il vous sera demandé de le signer électroniquement.
               </p>
-              <p className="text-sm text-primary font-medium">
+              <p className="text-sm text-primary font-medium mb-4">
                 Cette signature est obligatoire et ne prend que quelques secondes.
               </p>
+              <Button className="w-full">
+                Signer
+              </Button>
             </div>
 
             {/* Create account checkbox */}
