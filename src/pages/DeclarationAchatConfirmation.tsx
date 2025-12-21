@@ -12,12 +12,11 @@ const DeclarationAchatConfirmation = () => {
   const [createAccount, setCreateAccount] = useState(false);
   const [phoneNumber, setPhoneNumber] = useState("");
   const [email, setEmail] = useState("");
-  const [wantsEmailLink, setWantsEmailLink] = useState(false);
 
   const handleContinue = () => {
     // Navigate to payment page with account creation preference
     navigate('/services/carte-grise/declaration-achat/paiement', { 
-      state: { createAccount, phoneNumber, email: wantsEmailLink ? email : undefined } 
+      state: { createAccount, phoneNumber, email } 
     });
   };
 
@@ -67,33 +66,17 @@ const DeclarationAchatConfirmation = () => {
                 />
               </div>
               
-              <div className="flex items-center space-x-3 pt-2">
-                <Checkbox 
-                  id="wantsEmail" 
-                  checked={wantsEmailLink}
-                  onCheckedChange={(checked) => setWantsEmailLink(checked === true)}
+              <div className="space-y-2">
+                <Label htmlFor="email">Adresse email <span className="text-destructive">*</span></Label>
+                <Input
+                  id="email"
+                  type="email"
+                  placeholder="votre@email.com"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  required
                 />
-                <label 
-                  htmlFor="wantsEmail" 
-                  className="text-sm cursor-pointer"
-                >
-                  Si vous souhaitez recevoir le lien de paiement par mail, cochez cette case <span className="text-muted-foreground italic">(optionnel)</span>
-                </label>
               </div>
-
-              {wantsEmailLink && (
-                <div className="space-y-2 pt-2">
-                  <Label htmlFor="email">Adresse email <span className="text-destructive">*</span></Label>
-                  <Input
-                    id="email"
-                    type="email"
-                    placeholder="votre@email.com"
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    required
-                  />
-                </div>
-              )}
             </div>
 
             {/* Mandate notice */}
