@@ -141,7 +141,7 @@ const CarteGrise = () => {
                       <div className="space-y-3 text-sm">
                         {procedure.title === "Enregistrer une vente" ? (
                           <>
-                            <p className="font-semibold text-primary">Coût du service : 29,90 €</p>
+                            <p className="font-semibold text-primary">Coût du service : 29,99 €</p>
                             <p className="text-foreground">Si vous venez de vendre votre véhicule, il est important d'enregistrer la vente.</p>
                             <p className="text-foreground">Si cette démarche n'est pas faite, le véhicule peut rester à votre nom et vous risquez de recevoir les amendes à la place du nouveau propriétaire.</p>
                             <p className="font-medium text-foreground">Nous pouvons vous aider :</p>
