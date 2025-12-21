@@ -59,11 +59,19 @@ const proProcedures = [
 ];
 
 const CarteGrise = () => {
-  const [expandedCard, setExpandedCard] = useState<number | null>(null);
+  const [expandedCards, setExpandedCards] = useState<Set<number>>(new Set());
   const [expandedProCards, setExpandedProCards] = useState<Set<number>>(new Set());
 
   const toggleCard = (index: number) => {
-    setExpandedCard(expandedCard === index ? null : index);
+    setExpandedCards(prev => {
+      const newSet = new Set(prev);
+      if (newSet.has(index)) {
+        newSet.delete(index);
+      } else {
+        newSet.add(index);
+      }
+      return newSet;
+    });
   };
 
   const toggleProCard = (index: number) => {
@@ -117,7 +125,7 @@ const CarteGrise = () => {
                           <h3 className="text-base font-semibold text-foreground group-hover:text-primary transition-colors">
                             {procedure.title}
                           </h3>
-                          <ChevronDown className={`w-5 h-5 text-muted-foreground transition-transform duration-300 ${expandedCard === index ? 'rotate-180' : ''}`} />
+                          <ChevronDown className={`w-5 h-5 text-muted-foreground transition-transform duration-300 ${expandedCards.has(index) ? 'rotate-180' : ''}`} />
                         </div>
                         <p className="text-sm text-muted-foreground">
                           {procedure.description}
@@ -126,7 +134,7 @@ const CarteGrise = () => {
                     </div>
                     
                     {/* Expanded content */}
-                    <div className={`overflow-hidden transition-all duration-300 ${expandedCard === index ? 'max-h-96 mt-4 pt-4 border-t border-border' : 'max-h-0'}`}>
+                    <div className={`overflow-hidden transition-all duration-300 ${expandedCards.has(index) ? 'max-h-96 mt-4 pt-4 border-t border-border' : 'max-h-0'}`}>
                       <div className="space-y-3 text-sm">
                         <p className="font-semibold text-primary">Coût du service : 29,90 €</p>
                         <p className="text-muted-foreground text-xs">(hors taxes et redevances liées à la carte grise, fixées par l'État)</p>
