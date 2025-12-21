@@ -38,6 +38,7 @@ const requiredDocuments: DocumentItem[] = [
   },
   {
     title: "Carte d'identité (recto et verso)",
+    description: "Ce document est utilisé uniquement pour la réalisation de votre démarche administrative.",
     Icon: CreditCard,
   },
 ];
