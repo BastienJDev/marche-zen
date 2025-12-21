@@ -189,7 +189,7 @@ const DeclarationAchat = () => {
               <Button 
                 className="w-full py-6 text-lg"
                 disabled={!hasFiles}
-                onClick={() => navigate('/services/carte-grise/declaration-achat/paiement')}
+                onClick={() => navigate('/services/carte-grise/declaration-achat/confirmation')}
               >
                 Envoyer mes documents
               </Button>
