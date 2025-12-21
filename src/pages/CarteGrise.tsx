@@ -190,9 +190,9 @@ const CarteGrise = () => {
                               <p className="font-medium text-foreground mb-2">Notre rôle pour cette démarche</p>
                               <p className="text-foreground mb-2">Nous agissons comme intermédiaire :</p>
                               <ul className="list-disc list-inside text-foreground space-y-1 ml-2">
-                                <li>vous nous transmettez vos documents,</li>
-                                <li>nous transmettons votre demande à un professionnel habilité,</li>
-                                <li>une fois la démarche effectuée, nous vous envoyons votre déclaration d'achat par email.</li>
+                                <li>Vous nous transmettez vos documents.</li>
+                                <li>Nous transmettons votre demande à un professionnel habilité.</li>
+                                <li>Une fois la démarche effectuée, nous vous envoyons votre déclaration d'achat par email.</li>
                               </ul>
                             </div>
                           </>
