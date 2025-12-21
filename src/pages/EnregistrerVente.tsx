@@ -75,9 +75,6 @@ const EnregistrerVente = () => {
                 Si vous venez de vendre votre véhicule, il est important d'enregistrer la vente.
               </p>
               <p className="text-muted-foreground mb-4">
-                Si cette démarche n'est pas faite, le véhicule peut rester à votre nom et vous risquez de recevoir les amendes à la place du nouveau propriétaire.
-              </p>
-              <p className="text-muted-foreground mb-4">
                 Une fois votre dossier complet, l'enregistrement de la vente est généralement effectué dans la journée.
               </p>
               <p className="text-primary font-medium">
