@@ -12,7 +12,7 @@ const procedures = [
   },
   {
     Icon: Copy,
-    title: "Duplicata",
+    title: "Vous avez perdu votre carte grise",
     description: "Vous avez perdu votre carte grise et vous souhaitez en demander une nouvelle.",
     link: "/services/carte-grise/duplicata",
   },
