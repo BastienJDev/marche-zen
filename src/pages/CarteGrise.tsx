@@ -1,0 +1,219 @@
+import { useState } from "react";
+import { Header } from "@/components/Header";
+import { UserCheck, Copy, Globe, FileText, MapPin, FileSearch, Warehouse, ClipboardList, ChevronDown } from "lucide-react";
+import { Link } from "react-router-dom";
+
+const procedures = [
+  {
+    Icon: UserCheck,
+    title: "Changement de titulaire",
+    description: "Vous venez d'acheter un véhicule et vous souhaitez l'immatriculer à votre nom.",
+    link: "/services/carte-grise/changement-titulaire",
+  },
+  {
+    Icon: Copy,
+    title: "Duplicata",
+    description: "Vous avez perdu votre carte grise et vous souhaitez en demander une nouvelle.",
+    link: "/services/carte-grise/duplicata",
+  },
+  {
+    Icon: Globe,
+    title: "Immatriculation provisoire (WW) pour véhicule étranger",
+    description: "Vous avez acheté un véhicule à l'étranger et vous souhaitez obtenir une immatriculation provisoire WW, valable 4 mois.",
+    link: "/services/carte-grise/immatriculation-ww",
+  },
+  {
+    Icon: FileText,
+    title: "Enregistrer une vente",
+    description: "Vous venez de vendre votre véhicule et vous souhaitez enregistrer la vente au nom du nouveau propriétaire.",
+    link: "/services/carte-grise/enregistrer-vente",
+  },
+  {
+    Icon: MapPin,
+    title: "Changement d'adresse",
+    description: "Vous êtes propriétaire d'un véhicule et vous avez changé d'adresse ? Vous souhaitez modifier l'adresse inscrite sur la carte grise.",
+    link: "/services/carte-grise/changement-adresse",
+  },
+  {
+    Icon: FileSearch,
+    title: "Fiche d'identification",
+    description: "Vous avez perdu la carte grise de votre véhicule et vous avez besoin d'un document pour pouvoir effectuer le contrôle technique.",
+    link: "/services/carte-grise/fiche-identification",
+  },
+];
+
+const proProcedures = [
+  {
+    Icon: Warehouse,
+    title: "W garage",
+    description: "Vous êtes professionnel de l'automobile et souhaitez obtenir ou renouveler un W garage.",
+    link: "/services/carte-grise/w-garage",
+  },
+  {
+    Icon: ClipboardList,
+    title: "Déclaration d'achat",
+    description: "Vous êtes professionnel de l'automobile et souhaitez déclarer l'achat d'un véhicule.",
+    link: "/services/carte-grise/declaration-achat",
+    badge: "Traitement rapide",
+  },
+];
+
+const CarteGrise = () => {
+  const [expandedCard, setExpandedCard] = useState<number | null>(null);
+  const [expandedProCard, setExpandedProCard] = useState<number | null>(null);
+
+  const toggleCard = (index: number) => {
+    setExpandedCard(expandedCard === index ? null : index);
+  };
+
+  const toggleProCard = (index: number) => {
+    setExpandedProCard(expandedProCard === index ? null : index);
+  };
+
+  return (
+    <div className="min-h-screen bg-background">
+      <Header />
+      <main>
+        {/* Hero section */}
+        <section className="py-12 md:py-20 bg-card">
+          <div className="container">
+            <div className="max-w-3xl mx-auto text-center">
+              <h1 className="text-3xl md:text-4xl font-bold text-primary mb-4">
+                Carte grise
+              </h1>
+              <p className="text-primary/80 text-lg">
+                Voici les démarches pour lesquelles nous pouvons vous accompagner
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* Procedures section */}
+        <section className="py-12 md:py-16">
+          <div className="container">
+            <div className="max-w-4xl mx-auto">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+                {procedures.map((procedure, index) => (
+                  <div
+                    key={index}
+                    className="group bg-card border-2 border-border rounded-2xl p-6 text-left hover:border-primary hover:shadow-lg transition-all duration-300 animate-fade-up cursor-pointer"
+                    style={{ animationDelay: `${index * 100}ms` }}
+                    onClick={() => toggleCard(index)}
+                  >
+                    <div className="flex items-start gap-4">
+                      <div className="w-12 h-12 shrink-0 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 group-hover:scale-110 transition-all duration-300">
+                        <procedure.Icon className="w-6 h-6 text-primary" />
+                      </div>
+                      <div className="flex-1">
+                        <div className="flex items-center justify-between mb-2">
+                          <h3 className="text-base font-semibold text-foreground group-hover:text-primary transition-colors">
+                            {procedure.title}
+                          </h3>
+                          <ChevronDown className={`w-5 h-5 text-muted-foreground transition-transform duration-300 ${expandedCard === index ? 'rotate-180' : ''}`} />
+                        </div>
+                        <p className="text-sm text-muted-foreground">
+                          {procedure.description}
+                        </p>
+                      </div>
+                    </div>
+                    
+                    {/* Expanded content */}
+                    <div className={`overflow-hidden transition-all duration-300 ${expandedCard === index ? 'max-h-96 mt-4 pt-4 border-t border-border' : 'max-h-0'}`}>
+                      <div className="space-y-3 text-sm">
+                        <p className="font-semibold text-primary">Coût du service : 29,90 €</p>
+                        <p className="text-muted-foreground text-xs">(hors taxes et redevances liées à la carte grise, fixées par l'État)</p>
+                        <p className="text-foreground">Nous nous occupons de toutes les démarches administratives pour vous.</p>
+                        <p className="text-foreground">Vous recevez un document provisoire vous permettant de circuler sous 24 heures.</p>
+                        <p className="text-foreground">La carte grise définitive est ensuite envoyée à votre domicile sous 5 à 7 jours.</p>
+                        <Link
+                          to={procedure.link}
+                          className="inline-block mt-2 bg-primary text-primary-foreground px-4 py-2 rounded-lg font-medium hover:bg-primary/90 transition-colors"
+                          onClick={(e) => e.stopPropagation()}
+                        >
+                          Commencer la démarche
+                        </Link>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Pro section */}
+        <section className="py-12 md:py-16 bg-secondary">
+          <div className="container">
+            <div className="max-w-4xl mx-auto">
+              <h2 className="text-xl md:text-2xl font-bold text-foreground text-center mb-8">
+                Pour les professionnels de l'automobile
+              </h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+                {proProcedures.map((procedure, index) => (
+                  <div
+                    key={index}
+                    className="group bg-background border-2 border-border rounded-2xl p-6 text-left hover:border-primary hover:shadow-lg transition-all duration-300 animate-fade-up cursor-pointer"
+                    style={{ animationDelay: `${index * 100}ms` }}
+                    onClick={() => toggleProCard(index)}
+                  >
+                    <div className="flex items-start gap-4">
+                      <div className="w-12 h-12 shrink-0 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 group-hover:scale-110 transition-all duration-300">
+                        <procedure.Icon className="w-6 h-6 text-primary" />
+                      </div>
+                      <div className="flex-1">
+                        <div className="flex items-center justify-between mb-2">
+                          <div className="flex items-center gap-2 flex-wrap">
+                            <h3 className="text-base font-semibold text-foreground group-hover:text-primary transition-colors">
+                              {procedure.title}
+                            </h3>
+                            {procedure.badge && (
+                              <span className="bg-accent text-accent-foreground text-xs font-medium px-2 py-0.5 rounded-full">
+                                {procedure.badge}
+                              </span>
+                            )}
+                          </div>
+                          <ChevronDown className={`w-5 h-5 text-muted-foreground transition-transform duration-300 shrink-0 ${expandedProCard === index ? 'rotate-180' : ''}`} />
+                        </div>
+                        <p className="text-sm text-muted-foreground">
+                          {procedure.description}
+                        </p>
+                      </div>
+                    </div>
+                    
+                    {/* Expanded content */}
+                    <div className={`overflow-hidden transition-all duration-300 ${expandedProCard === index ? 'max-h-96 mt-4 pt-4 border-t border-border' : 'max-h-0'}`}>
+                      <div className="space-y-3 text-sm">
+                        <p className="font-semibold text-primary">Coût du service : 29,90 €</p>
+                        <p className="text-muted-foreground text-xs">(hors taxes et redevances liées à la carte grise, fixées par l'État)</p>
+                        <p className="text-foreground">Nous nous occupons de toutes les démarches administratives pour vous.</p>
+                        <p className="text-foreground">Vous recevez un document provisoire vous permettant de circuler sous 24 heures.</p>
+                        <p className="text-foreground">La carte grise définitive est ensuite envoyée à votre domicile sous 5 à 7 jours.</p>
+                        <Link
+                          to={procedure.link}
+                          className="inline-block mt-2 bg-primary text-primary-foreground px-4 py-2 rounded-lg font-medium hover:bg-primary/90 transition-colors"
+                          onClick={(e) => e.stopPropagation()}
+                        >
+                          Commencer la démarche
+                        </Link>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer className="py-6 bg-secondary">
+        <div className="container">
+          <p className="text-xs text-muted-foreground text-center max-w-2xl mx-auto">
+            Les démarches sont réalisées sur la plateforme officielle de l'ANTS. Notre service consiste à vous assister et à réaliser la démarche pour vous.
+          </p>
+        </div>
+      </footer>
+    </div>
+  );
+};
+
+export default CarteGrise;
