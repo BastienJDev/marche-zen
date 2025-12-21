@@ -350,7 +350,7 @@ export const FAQSection = () => {
           </div>
 
           {/* Section header */}
-          <div className="text-center mt-[200px] mb-10 animate-fade-up">
+          <div className="text-center mt-[250px] mb-10 animate-fade-up">
             <h3 className="text-xl md:text-2xl font-bold text-foreground mb-3">
               Questions fréquentes
             </h3>
