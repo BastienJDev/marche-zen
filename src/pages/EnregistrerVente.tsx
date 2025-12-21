@@ -13,7 +13,7 @@ interface DocumentItem {
 const requiredDocuments: DocumentItem[] = [
   {
     title: "Carte grise du véhicule",
-    description: "Prenez les deux côtés en photo",
+    description: "Vous devez barrer la carte grise et indiquer la date de la vente. Prenez les deux côtés en photo.",
     Icon: FileText,
   },
   {
