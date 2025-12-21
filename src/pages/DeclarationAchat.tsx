@@ -27,7 +27,7 @@ const requiredDocuments: DocumentItem[] = [
     Icon: FileText,
   },
   {
-    title: "Carte d'identité du professionnel (recto et verso)",
+    title: "Carte d'identité (recto et verso)",
     description: "Ce document est utilisé uniquement pour la réalisation de votre démarche administrative.",
     Icon: CreditCard,
   },
