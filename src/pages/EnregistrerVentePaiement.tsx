@@ -67,27 +67,7 @@ const EnregistrerVentePaiement = () => {
               </div>
             </div>
 
-            <div className="space-y-4">
-              <h3 className="font-semibold flex items-center gap-2">
-                👉 Ce que comprend notre service :
-              </h3>
-              
-              <div className="space-y-3 pl-4">
-                <div className="flex items-start gap-3 p-3 bg-background border rounded-lg">
-                  <FileText className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
-                  <p className="text-sm text-foreground/80">
-                    Enregistrement de votre vente sur le site officiel de l'ANTS
-                  </p>
-                </div>
-                
-                <div className="flex items-start gap-3 p-3 bg-background border rounded-lg">
-                  <Phone className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
-                  <p className="text-sm text-foreground/80">
-                    Un professionnel vous recontactera pour confirmer que la démarche a bien été effectuée
-                  </p>
-                </div>
-              </div>
-            </div>
+
 
             <div className="flex items-start space-x-3 p-4 bg-muted/30 rounded-lg">
               <Checkbox 
