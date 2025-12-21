@@ -333,7 +333,7 @@ export const FAQSection = () => {
           </div>
 
           {/* Information notice */}
-          <div className="text-center mb-6 animate-fade-up">
+          <div className="text-center mb-6 mt-10 animate-fade-up">
             <p className="text-foreground font-medium mb-4">
               Selon la nature de votre demande, les démarches administratives sont réalisées :
             </p>
