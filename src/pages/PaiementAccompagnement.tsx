@@ -12,6 +12,7 @@ const PaiementAccompagnement = () => {
   const [authorizeData, setAuthorizeData] = useState(false);
   const [phoneNumber, setPhoneNumber] = useState("");
   const [email, setEmail] = useState("");
+  const [wantsEmailLink, setWantsEmailLink] = useState(false);
 
   return (
     <div className="min-h-screen bg-background">
@@ -43,26 +44,43 @@ const PaiementAccompagnement = () => {
               </p>
               
               <div className="space-y-2">
-                <Label htmlFor="phone">Numéro de téléphone</Label>
+                <Label htmlFor="phone">Numéro de téléphone <span className="text-destructive">*</span></Label>
                 <Input
                   id="phone"
                   type="tel"
                   placeholder="06 12 34 56 78"
                   value={phoneNumber}
                   onChange={(e) => setPhoneNumber(e.target.value)}
+                  required
                 />
               </div>
               
-              <div className="space-y-2">
-                <Label htmlFor="email">Email</Label>
-                <Input
-                  id="email"
-                  type="email"
-                  placeholder="votre@email.com"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
+              <div className="flex items-center space-x-3 pt-2">
+                <Checkbox 
+                  id="wantsEmail" 
+                  checked={wantsEmailLink}
+                  onCheckedChange={(checked) => setWantsEmailLink(checked === true)}
                 />
+                <label 
+                  htmlFor="wantsEmail" 
+                  className="text-sm cursor-pointer"
+                >
+                  Si vous souhaitez recevoir le lien de paiement par mail, cochez cette case <span className="text-muted-foreground italic">(optionnel)</span>
+                </label>
               </div>
+
+              {wantsEmailLink && (
+                <div className="space-y-2 pt-2">
+                  <Label htmlFor="email">Adresse email</Label>
+                  <Input
+                    id="email"
+                    type="email"
+                    placeholder="votre@email.com"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                  />
+                </div>
+              )}
             </div>
 
             <div className="space-y-4">
