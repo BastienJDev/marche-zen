@@ -60,14 +60,22 @@ const proProcedures = [
 
 const CarteGrise = () => {
   const [expandedCard, setExpandedCard] = useState<number | null>(null);
-  const [expandedProCard, setExpandedProCard] = useState<number | null>(null);
+  const [expandedProCards, setExpandedProCards] = useState<Set<number>>(new Set());
 
   const toggleCard = (index: number) => {
     setExpandedCard(expandedCard === index ? null : index);
   };
 
   const toggleProCard = (index: number) => {
-    setExpandedProCard(expandedProCard === index ? null : index);
+    setExpandedProCards(prev => {
+      const newSet = new Set(prev);
+      if (newSet.has(index)) {
+        newSet.delete(index);
+      } else {
+        newSet.add(index);
+      }
+      return newSet;
+    });
   };
 
   return (
@@ -172,7 +180,7 @@ const CarteGrise = () => {
                               </span>
                             )}
                           </div>
-                          <ChevronDown className={`w-5 h-5 text-muted-foreground transition-transform duration-300 shrink-0 ${expandedProCard === index ? 'rotate-180' : ''}`} />
+                          <ChevronDown className={`w-5 h-5 text-muted-foreground transition-transform duration-300 shrink-0 ${expandedProCards.has(index) ? 'rotate-180' : ''}`} />
                         </div>
                         <p className="text-sm text-muted-foreground">
                           {procedure.description}
@@ -181,7 +189,7 @@ const CarteGrise = () => {
                     </div>
                     
                     {/* Expanded content */}
-                    <div className={`overflow-hidden transition-all duration-300 ${expandedProCard === index ? 'max-h-[500px] mt-4 pt-4 border-t border-border' : 'max-h-0'}`}>
+                    <div className={`overflow-hidden transition-all duration-300 ${expandedProCards.has(index) ? 'max-h-[500px] mt-4 pt-4 border-t border-border' : 'max-h-0'}`}>
                       <div className="space-y-3 text-sm">
                         {procedure.title === "Déclaration d'achat" ? (
                           <>
