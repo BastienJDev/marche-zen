@@ -37,6 +37,34 @@ const PaiementAccompagnement = () => {
               </p>
             </div>
 
+            <div className="space-y-4 p-4 bg-muted/30 rounded-lg">
+              <p className="text-sm text-foreground/80 leading-relaxed">
+                Mettez votre numéro de téléphone pour qu'un professionnel puisse vous rappeler pour vous envoyer le lien de paiement pour payer les frais de votre carte grise
+              </p>
+              
+              <div className="space-y-2">
+                <Label htmlFor="phone">Numéro de téléphone</Label>
+                <Input
+                  id="phone"
+                  type="tel"
+                  placeholder="06 12 34 56 78"
+                  value={phoneNumber}
+                  onChange={(e) => setPhoneNumber(e.target.value)}
+                />
+              </div>
+              
+              <div className="space-y-2">
+                <Label htmlFor="email">Email</Label>
+                <Input
+                  id="email"
+                  type="email"
+                  placeholder="votre@email.com"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                />
+              </div>
+            </div>
+
             <div className="space-y-4">
               <h3 className="font-semibold flex items-center gap-2">
                 👉 Le paiement s'effectue en deux étapes :
@@ -66,34 +94,6 @@ const PaiementAccompagnement = () => {
                 👉 Les frais liés à la carte grise (taxes officielles) sont réglés 
                 séparément et correspondent aux montants fixés par l'administration.
               </p>
-            </div>
-
-            <div className="space-y-4 p-4 bg-muted/30 rounded-lg">
-              <p className="text-sm text-foreground/80 leading-relaxed">
-                Mettez votre numéro de téléphone pour qu'un professionnel puisse vous rappeler pour vous envoyer le lien de paiement pour payer les frais de votre carte grise
-              </p>
-              
-              <div className="space-y-2">
-                <Label htmlFor="phone">Numéro de téléphone</Label>
-                <Input
-                  id="phone"
-                  type="tel"
-                  placeholder="06 12 34 56 78"
-                  value={phoneNumber}
-                  onChange={(e) => setPhoneNumber(e.target.value)}
-                />
-              </div>
-              
-              <div className="space-y-2">
-                <Label htmlFor="email">Email</Label>
-                <Input
-                  id="email"
-                  type="email"
-                  placeholder="votre@email.com"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                />
-              </div>
             </div>
 
             <div className="flex items-start space-x-3 p-4 bg-muted/30 rounded-lg">
