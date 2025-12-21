@@ -7,6 +7,7 @@ import { CreditCard, Shield, Phone, FileText } from "lucide-react";
 
 const PaiementAccompagnement = () => {
   const [accepted, setAccepted] = useState(false);
+  const [authorizeData, setAuthorizeData] = useState(false);
 
   return (
     <div className="min-h-screen bg-background">
@@ -65,6 +66,20 @@ const PaiementAccompagnement = () => {
 
             <div className="flex items-start space-x-3 p-4 bg-muted/30 rounded-lg">
               <Checkbox 
+                id="authorize" 
+                checked={authorizeData}
+                onCheckedChange={(checked) => setAuthorizeData(checked === true)}
+              />
+              <label 
+                htmlFor="authorize" 
+                className="text-sm leading-relaxed cursor-pointer"
+              >
+                J'autorise demarcheenligne.fr à collecter et transmettre mes documents à un professionnel habilité afin de réaliser la démarche demandée.
+              </label>
+            </div>
+
+            <div className="flex items-start space-x-3 p-4 bg-muted/30 rounded-lg">
+              <Checkbox 
                 id="accept" 
                 checked={accepted}
                 onCheckedChange={(checked) => setAccepted(checked === true)}
@@ -78,7 +93,7 @@ const PaiementAccompagnement = () => {
             </div>
 
             <div className="pt-4">
-              <Button className="w-full" size="lg" disabled={!accepted}>
+              <Button className="w-full" size="lg" disabled={!accepted || !authorizeData}>
                 Procéder au paiement – 30 €
               </Button>
             </div>
