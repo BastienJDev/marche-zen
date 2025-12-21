@@ -7,6 +7,7 @@ export const HowItWorksSection = () => {
   const steps = [
     {
       title: "Vous choisissez la démarche dont vous avez besoin",
+      description: "Sélectionnez parmi nos services celui qui correspond à votre situation.",
     },
     {
       title: "Vous consultez la liste des éléments à nous envoyer",
