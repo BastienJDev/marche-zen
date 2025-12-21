@@ -3,11 +3,15 @@ import { Header } from "@/components/Header";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Checkbox } from "@/components/ui/checkbox";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
 import { CreditCard, Shield, Phone, FileText } from "lucide-react";
 
 const PaiementAccompagnement = () => {
   const [accepted, setAccepted] = useState(false);
   const [authorizeData, setAuthorizeData] = useState(false);
+  const [phoneNumber, setPhoneNumber] = useState("");
+  const [email, setEmail] = useState("");
 
   return (
     <div className="min-h-screen bg-background">
@@ -62,6 +66,34 @@ const PaiementAccompagnement = () => {
                 👉 Les frais liés à la carte grise (taxes officielles) sont réglés 
                 séparément et correspondent aux montants fixés par l'administration.
               </p>
+            </div>
+
+            <div className="space-y-4 p-4 bg-muted/30 rounded-lg">
+              <p className="text-sm text-foreground/80 leading-relaxed">
+                Mettez votre numéro de téléphone pour qu'un professionnel puisse vous rappeler pour vous envoyer le lien de paiement pour payer les frais de votre carte grise
+              </p>
+              
+              <div className="space-y-2">
+                <Label htmlFor="phone">Numéro de téléphone</Label>
+                <Input
+                  id="phone"
+                  type="tel"
+                  placeholder="06 12 34 56 78"
+                  value={phoneNumber}
+                  onChange={(e) => setPhoneNumber(e.target.value)}
+                />
+              </div>
+              
+              <div className="space-y-2">
+                <Label htmlFor="email">Email</Label>
+                <Input
+                  id="email"
+                  type="email"
+                  placeholder="votre@email.com"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                />
+              </div>
             </div>
 
             <div className="flex items-start space-x-3 p-4 bg-muted/30 rounded-lg">
