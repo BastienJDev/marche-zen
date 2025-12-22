@@ -5,17 +5,22 @@ import { Link, useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { Checkbox } from "@/components/ui/checkbox";
 
 const ImmatriculationWWConfirmation = () => {
   const navigate = useNavigate();
   const [phoneNumber, setPhoneNumber] = useState("");
   const [email, setEmail] = useState("");
+  const [authorizeCollection, setAuthorizeCollection] = useState(false);
+  const [understandPayment, setUnderstandPayment] = useState(false);
 
   const handleContinue = () => {
     navigate('/services/carte-grise/immatriculation-ww/paiement', { 
       state: { phoneNumber, email } 
     });
   };
+
+  const canContinue = phoneNumber.trim() !== "" && email.trim() !== "" && authorizeCollection && understandPayment;
 
   return (
     <div className="min-h-screen bg-background">
@@ -129,11 +134,39 @@ const ImmatriculationWWConfirmation = () => {
               </div>
             </div>
 
+            {/* Checkboxes */}
+            <div className="space-y-4 mb-6">
+              <div className="flex items-start gap-3">
+                <Checkbox 
+                  id="authorize" 
+                  checked={authorizeCollection}
+                  onCheckedChange={(checked) => setAuthorizeCollection(checked === true)}
+                  className="mt-1"
+                />
+                <Label htmlFor="authorize" className="text-sm text-foreground leading-relaxed cursor-pointer">
+                  J'autorise demarcheenligne.fr à collecter et transmettre mes documents à un professionnel habilité afin de réaliser la démarche demandée.
+                </Label>
+              </div>
+              
+              <div className="flex items-start gap-3">
+                <Checkbox 
+                  id="understand" 
+                  checked={understandPayment}
+                  onCheckedChange={(checked) => setUnderstandPayment(checked === true)}
+                  className="mt-1"
+                />
+                <Label htmlFor="understand" className="text-sm text-foreground leading-relaxed cursor-pointer">
+                  J'ai compris que le paiement concerne uniquement les frais d'accompagnement et qu'un second paiement sera demandé pour l'immatriculation provisoire WW.
+                </Label>
+              </div>
+            </div>
+
             {/* CTA Button */}
             <div>
               <Button 
                 className="w-full py-6 text-lg"
                 onClick={handleContinue}
+                disabled={!canContinue}
               >
                 Continuer vers le paiement
               </Button>
