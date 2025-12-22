@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Header } from "@/components/Header";
-import { ArrowLeft, FileText, CreditCard, Upload, X, FileCheck, Car, Globe } from "lucide-react";
+import { ArrowLeft, FileText, CreditCard, Upload, X, FileCheck, Car, Globe, ShieldCheck } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 
@@ -8,31 +8,42 @@ interface DocumentItem {
   title: string;
   description?: string;
   Icon: React.ComponentType<{ className?: string }>;
+  optional?: boolean;
 }
 
 const requiredDocuments: DocumentItem[] = [
   {
-    title: "Votre pièce d'identité",
+    title: "Pièce d'identité du nouveau propriétaire (ou passeport)",
     Icon: CreditCard,
   },
   {
-    title: "Un justificatif de domicile (moins de 6 mois)",
-    description: "Ce document nous permet de confirmer votre adresse. Vous pouvez nous envoyer une facture d'électricité (EDF), de gaz, d'eau, de téléphone, ou un avis d'imposition.",
+    title: "Justificatif de domicile (moins de 6 mois)",
+    description: "Vous pouvez nous envoyer une Facture EDF, eau, gaz, téléphone ou avis d'imposition.",
     Icon: FileText,
   },
   {
-    title: "Le certificat d'immatriculation étranger du véhicule",
+    title: "Document d'achat du véhicule",
+    description: "Facture d'achat ou certificat de vente (document remis lors de l'achat à l'étranger).",
+    Icon: FileText,
+  },
+  {
+    title: "Ancienne immatriculation étrangère",
+    description: "Carte grise étrangère ou document officiel du véhicule.",
     Icon: Globe,
   },
   {
-    title: "L'attestation d'assurance du véhicule",
-    Icon: FileText,
-  },
-  {
-    title: "Le contrôle technique (si véhicule de plus de 4 ans)",
-    Icon: Car,
+    title: "Attestation d'assurance du véhicule",
+    description: "Assurance en cours de validité pour le véhicule.",
+    Icon: ShieldCheck,
   },
 ];
+
+const optionalDocument: DocumentItem = {
+  title: "Certificat de conformité (COC)",
+  description: "Document du constructeur attestant que le véhicule est conforme (si disponible).",
+  Icon: Car,
+  optional: true,
+};
 
 const ImmatriculationWW = () => {
   const navigate = useNavigate();
@@ -96,7 +107,7 @@ const ImmatriculationWW = () => {
             </div>
 
             {/* Document list */}
-            <div className="space-y-3 mb-8">
+            <div className="space-y-3 mb-6">
               {requiredDocuments.map((doc, index) => (
                 <div
                   key={index}
@@ -118,6 +129,26 @@ const ImmatriculationWW = () => {
                   </div>
                 </div>
               ))}
+            </div>
+
+            {/* Optional document */}
+            <div className="mb-8">
+              <p className="text-sm text-muted-foreground mb-3">
+                Si vous avez ce document, ça pourrait nous servir mais ce n'est pas obligatoire :
+              </p>
+              <div className="flex items-start gap-3 p-4 bg-muted/50 border border-border rounded-xl">
+                <div className="w-8 h-8 shrink-0 rounded-full bg-muted flex items-center justify-center">
+                  <optionalDocument.Icon className="w-4 h-4 text-muted-foreground" />
+                </div>
+                <div>
+                  <h3 className="font-medium text-foreground text-sm">
+                    {optionalDocument.title}
+                  </h3>
+                  <p className="text-xs text-muted-foreground mt-0.5">
+                    {optionalDocument.description}
+                  </p>
+                </div>
+              </div>
             </div>
 
             {/* Upload zone */}
