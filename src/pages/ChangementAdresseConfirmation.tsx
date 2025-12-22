@@ -37,9 +37,18 @@ const ChangementAdresseConfirmation = () => {
               <h1 className="text-2xl md:text-3xl font-bold text-foreground mb-3">
                 Documents reçus
               </h1>
-              <p className="text-muted-foreground">
+              <p className="text-muted-foreground mb-4">
                 Nous avons bien reçu vos documents. Merci de compléter vos coordonnées pour finaliser votre demande.
               </p>
+              <div className="text-left bg-card border border-border rounded-xl p-4">
+                <p className="font-semibold text-foreground mb-2">Frais d'accompagnement</p>
+                <p className="text-sm text-foreground mb-2">
+                  Ces frais correspondent à notre service d'assistance administrative : vérification des documents et transmission du dossier à un professionnel habilité.
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  👉 Le changement d'adresse est gratuit (aucune taxe d'État à payer), seuls les frais d'accompagnement s'appliquent.
+                </p>
+              </div>
             </div>
 
             {/* Contact info */}
@@ -94,11 +103,7 @@ const ChangementAdresseConfirmation = () => {
                   className="mt-1"
                 />
                 <label htmlFor="accept-payment" className="text-sm text-foreground cursor-pointer">
-                  <span className="font-medium">Frais d'accompagnement</span>
-                  <br />
-                  Ces frais correspondent à notre service d'assistance administrative : vérification des documents et transmission du dossier à un professionnel habilité.
-                  <br />
-                  <span className="text-muted-foreground">👉 Le changement d'adresse est gratuit (aucune taxe d'État à payer), seuls les frais d'accompagnement s'appliquent.</span>
+                  Je comprends que le paiement de 24,99 € correspond aux frais d'accompagnement pour le traitement de ma demande.
                 </label>
               </div>
             </div>
