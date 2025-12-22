@@ -17,6 +17,7 @@ import DuplicataConfirmation from "./pages/DuplicataConfirmation";
 import DuplicataPaiement from "./pages/DuplicataPaiement";
 import FicheIdentification from "./pages/FicheIdentification";
 import ImmatriculationWW from "./pages/ImmatriculationWW";
+import ImmatriculationWWConfirmation from "./pages/ImmatriculationWWConfirmation";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -42,6 +43,7 @@ const App = () => (
           <Route path="/services/carte-grise/duplicata/paiement" element={<DuplicataPaiement />} />
           <Route path="/services/carte-grise/fiche-identification" element={<FicheIdentification />} />
           <Route path="/services/carte-grise/immatriculation-ww" element={<ImmatriculationWW />} />
+          <Route path="/services/carte-grise/immatriculation-ww/confirmation" element={<ImmatriculationWWConfirmation />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
