@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Header } from "@/components/Header";
-import { ArrowLeft, FileText, FileCheck, CreditCard, Upload, X } from "lucide-react";
+import { ArrowLeft, FileText, FileCheck, CreditCard, Upload, X, Car } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 
@@ -117,6 +117,27 @@ const DeclarationAchat = () => {
                 </div>
               ))}
             </div>
+
+            {/* Optional document section */}
+            <div className="mb-8">
+              <p className="text-foreground mb-4">
+                Si vous avez ce document, ça pourrait nous servir mais ce n'est pas obligatoire :
+              </p>
+              <div className="flex items-start gap-3 p-4 bg-muted/50 border border-border rounded-xl">
+                <div className="w-8 h-8 shrink-0 rounded-full bg-primary/10 flex items-center justify-center">
+                  <Car className="w-4 h-4 text-primary" />
+                </div>
+                <div>
+                  <h3 className="font-medium text-foreground text-sm">
+                    Certificat de conformité (COC)
+                  </h3>
+                  <p className="text-xs text-muted-foreground mt-0.5">
+                    Document du constructeur attestant que le véhicule est conforme (si disponible).
+                  </p>
+                </div>
+              </div>
+            </div>
+
             {/* Upload zone */}
             <div className="mb-6">
               <label className="block">
