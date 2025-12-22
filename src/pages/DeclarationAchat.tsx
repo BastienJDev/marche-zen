@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Header } from "@/components/Header";
-import { ArrowLeft, FileText, FileCheck, CreditCard, Upload, X, Car } from "lucide-react";
+import { ArrowLeft, FileText, FileCheck, CreditCard, Upload, X } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 
@@ -125,14 +125,14 @@ const DeclarationAchat = () => {
               </p>
               <div className="flex items-start gap-3 p-4 bg-muted/50 border border-border rounded-xl">
                 <div className="w-8 h-8 shrink-0 rounded-full bg-primary/10 flex items-center justify-center">
-                  <Car className="w-4 h-4 text-primary" />
+                  <FileText className="w-4 h-4 text-primary" />
                 </div>
                 <div>
                   <h3 className="font-medium text-foreground text-sm">
-                    Certificat de conformité (COC)
+                    L'ancienne déclaration d'achat
                   </h3>
                   <p className="text-xs text-muted-foreground mt-0.5">
-                    Document du constructeur attestant que le véhicule est conforme (si disponible).
+                    Si vous avez acheté le véhicule à un professionnel, nous avons besoin de l'ancienne déclaration d'achat.
                   </p>
                 </div>
               </div>
