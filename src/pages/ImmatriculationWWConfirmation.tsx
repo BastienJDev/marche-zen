@@ -45,20 +45,49 @@ const ImmatriculationWWConfirmation = () => {
               </p>
             </div>
 
-            {/* Next steps info */}
+            {/* Service info */}
             <div className="p-4 bg-primary/5 border border-primary/20 rounded-xl mb-6">
-              <h2 className="font-semibold text-foreground mb-2">Prochaines étapes</h2>
-              <ul className="text-sm text-foreground space-y-2">
-                <li>• Vérification de vos documents par notre équipe</li>
-                <li>• Réalisation de la démarche sur le site officiel de l'ANTS</li>
-                <li>• Réception de votre certificat d'immatriculation provisoire WW par email</li>
-              </ul>
+              <p className="text-sm text-foreground mb-3">
+                Ces frais correspondent à notre service d'assistance administrative :
+              </p>
+              <p className="text-sm text-foreground">
+                vérification de vos documents et transmission de votre dossier à un professionnel habilité pour l'obtention de votre immatriculation provisoire WW.
+              </p>
+            </div>
+
+            {/* Payment steps */}
+            <div className="p-4 bg-card border border-border rounded-xl mb-6">
+              <p className="text-foreground font-medium mb-4">
+                👉 Le paiement s'effectue en deux étapes :
+              </p>
+              
+              <div className="space-y-4">
+                <div className="flex items-start gap-3">
+                  <span className="text-lg">📄</span>
+                  <div>
+                    <h3 className="font-semibold text-foreground">Les frais d'accompagnement</h3>
+                    <p className="text-sm text-muted-foreground">
+                      Ils sont réglés directement à demarcheenligne.fr.
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="flex items-start gap-3">
+                  <span className="text-lg">📞</span>
+                  <div>
+                    <h3 className="font-semibold text-foreground">Les frais officiels WW</h3>
+                    <p className="text-sm text-muted-foreground">
+                      Après vérification de votre dossier, le professionnel habilité vous recontactera pour vous transmettre le lien de paiement correspondant aux taxes de l'immatriculation provisoire WW, fixées par l'administration.
+                    </p>
+                  </div>
+                </div>
+              </div>
             </div>
 
             {/* Phone and Email section */}
-            <div className="space-y-4 p-5 bg-card rounded-xl mb-6">
+            <div className="space-y-4 p-5 bg-card border border-border rounded-xl mb-6">
               <p className="text-sm text-foreground leading-relaxed">
-                Mettez votre numéro de téléphone pour que l'on puisse vous recontacter si un document bloque.
+                Mettez votre numéro de téléphone afin qu'un professionnel habilité puisse vous recontacter et vous transmettre le lien de paiement pour les taxes officielles liées à l'immatriculation provisoire WW.
               </p>
               
               <div className="space-y-2">
