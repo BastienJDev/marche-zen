@@ -108,11 +108,11 @@ const CarteGrise = () => {
         <section className="py-12 md:py-16">
           <div className="container">
             <div className="max-w-4xl mx-auto">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 items-start">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 items-stretch">
                 {procedures.map((procedure, index) => (
                   <div
                     key={procedure.link}
-                    className="group bg-card border-2 border-border rounded-2xl p-6 text-left hover:border-primary hover:shadow-lg transition-all duration-300 animate-fade-up cursor-pointer"
+                    className="group bg-card border-2 border-border rounded-2xl p-6 text-left hover:border-primary hover:shadow-lg transition-all duration-300 animate-fade-up cursor-pointer flex flex-col"
                     style={{ animationDelay: `${index * 100}ms` }}
                     onClick={(e) => {
                       console.log("[CarteGrise] click procedure", { index, title: procedure.title, target: (e.target as HTMLElement)?.tagName });
