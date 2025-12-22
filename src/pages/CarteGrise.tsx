@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Header } from "@/components/Header";
-import { UserCheck, Copy, Globe, FileText, MapPin, FileSearch, Warehouse, ClipboardList, ChevronDown } from "lucide-react";
+import { UserCheck, Copy, Globe, FileText, MapPin, Warehouse, ClipboardList, ChevronDown } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const procedures = [
@@ -33,12 +33,6 @@ const procedures = [
     title: "Changement d'adresse",
     description: "Vous êtes propriétaire d'un véhicule et vous avez changé d'adresse ? Vous souhaitez modifier l'adresse inscrite sur la carte grise.",
     link: "/services/carte-grise/changement-adresse",
-  },
-  {
-    Icon: FileSearch,
-    title: "Fiche d'identification",
-    description: "Vous avez perdu la carte grise de votre véhicule et vous avez besoin d'un document pour pouvoir effectuer le contrôle technique.",
-    link: "/services/carte-grise/fiche-identification",
   },
 ];
 
@@ -153,19 +147,6 @@ const CarteGrise = () => {
                             <p className="text-foreground">Si vous avez perdu votre carte grise</p>
                             <p className="text-foreground">Nous pouvons réaliser la demande auprès de la préfecture afin que vous receviez une nouvelle carte grise directement à votre domicile.</p>
                             <p className="text-foreground">👉 Vous n'aurez pas à repayer le prix de votre carte grise, seuls les frais de démarche s'appliquent.</p>
-                          </>
-                        ) : procedure.title === "Fiche d'identification" ? (
-                          <>
-                            <p className="font-semibold text-primary">Prix : 99,99 €</p>
-                            <p className="text-foreground">Vous avez perdu la carte grise de votre véhicule et vous avez besoin d'un document officiel pour pouvoir passer le contrôle technique.</p>
-                            <p className="text-foreground">Nous pouvons vous aider à obtenir une fiche d'identification du véhicule.</p>
-                            <p className="text-foreground">👉 Ce document ne remplace pas la carte grise,</p>
-                            <p className="text-foreground">👉 mais il vous permet de présenter le véhicule au contrôle technique en attendant de recevoir une nouvelle carte grise.</p>
-                            <div className="mt-3">
-                              <p className="font-medium text-foreground mb-2">Notre rôle pour cette démarche</p>
-                              <p className="text-foreground mb-2">Vous nous transmettez les documents demandés.</p>
-                              <p className="text-foreground">Nous transmettons votre demande afin que la fiche d'identification soit établie, puis nous vous l'envoyons par email.</p>
-                            </div>
                           </>
                         ) : (
                           <>
