@@ -161,6 +161,11 @@ const CarteGrise = () => {
                             <p className="text-foreground">Nous pouvons vous aider à obtenir une fiche d'identification du véhicule.</p>
                             <p className="text-foreground">👉 Ce document ne remplace pas la carte grise,</p>
                             <p className="text-foreground">👉 mais il vous permet de présenter le véhicule au contrôle technique en attendant de recevoir une nouvelle carte grise.</p>
+                            <div className="mt-3">
+                              <p className="font-medium text-foreground mb-2">Notre rôle pour cette démarche</p>
+                              <p className="text-foreground mb-2">Vous nous transmettez les documents demandés.</p>
+                              <p className="text-foreground">Nous transmettons votre demande afin que la fiche d'identification soit établie, puis nous vous l'envoyons par email.</p>
+                            </div>
                           </>
                         ) : (
                           <>
