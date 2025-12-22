@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Header } from "@/components/Header";
-import { UserCheck, Copy, Globe, FileText, MapPin, Warehouse, ClipboardList, ChevronDown } from "lucide-react";
+import { UserCheck, Copy, Globe, FileText, MapPin, ClipboardList, ChevronDown } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const procedures = [
@@ -37,12 +37,6 @@ const procedures = [
 ];
 
 const proProcedures = [
-  {
-    Icon: Warehouse,
-    title: "W garage",
-    description: "Vous êtes professionnel de l'automobile et souhaitez obtenir ou renouveler un W garage.",
-    link: "/services/carte-grise/w-garage",
-  },
   {
     Icon: ClipboardList,
     title: "Déclaration d'achat",
