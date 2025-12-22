@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Header } from "@/components/Header";
-import { ArrowLeft, FileText, CreditCard, Upload, X, FileCheck, MapPin } from "lucide-react";
+import { ArrowLeft, FileText, CreditCard, Upload, X, FileCheck, MapPin, Info } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 
@@ -12,18 +12,18 @@ interface DocumentItem {
 
 const requiredDocuments: DocumentItem[] = [
   {
-    title: "Votre carte grise actuelle",
-    description: "Le certificat d'immatriculation du véhicule concerné.",
+    title: "Carte grise du véhicule",
+    description: "Photo lisible recto et verso.",
     Icon: FileText,
   },
   {
-    title: "Un justificatif de domicile (moins de 6 mois)",
-    description: "Facture d'électricité (EDF), de gaz, d'eau, de téléphone, ou avis d'imposition. Ce document prouve votre nouvelle adresse.",
+    title: "Justificatif de domicile de moins de 6 mois",
+    description: "Facture EDF, eau, gaz, téléphone, quittance de loyer ou avis d'imposition.",
     Icon: MapPin,
   },
   {
-    title: "Votre pièce d'identité",
-    description: "Carte d'identité ou passeport en cours de validité.",
+    title: "Pièce d'identité du titulaire",
+    description: "Carte d'identité ou passeport recto et verso.",
     Icon: CreditCard,
   },
 ];
@@ -75,15 +75,28 @@ const ChangementAdresse = () => {
               <p className="text-muted-foreground mb-4">
                 Nous transmettons votre dossier à un professionnel habilité afin que votre nouvelle adresse soit enregistrée correctement.
               </p>
-              <p className="text-primary font-medium">
-                Veuillez préparer les documents suivants :
-              </p>
+            </div>
+
+            {/* Important notice */}
+            <div className="p-4 bg-primary/10 border border-primary/20 rounded-xl mb-8">
+              <div className="flex items-start gap-3">
+                <Info className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                <div>
+                  <p className="font-semibold text-foreground mb-2">Information importante</p>
+                  <p className="text-sm text-foreground">
+                    Lors d'un changement d'adresse, vous ne recevez pas une nouvelle carte grise.
+                  </p>
+                  <p className="text-sm text-foreground mt-1">
+                    Dans la majorité des cas, l'administration vous envoie une étiquette à coller sur votre carte grise actuelle.
+                  </p>
+                </div>
+              </div>
             </div>
 
             {/* Section title */}
             <div className="mb-6">
               <h2 className="text-lg font-semibold text-foreground">
-                Documents nécessaires
+                📄 Documents nécessaires
               </h2>
             </div>
 
