@@ -22,7 +22,10 @@ const Index = () => {
               <p>Nous l'accompagnons ensuite pour la suite de la démarche.</p>
             </div>
             <p className="text-xs text-muted-foreground text-center">
-              Les démarches sont réalisées sur la plateforme officielle de l'ANTS. Notre service consiste à vous assister et à réaliser la démarche pour vous.
+              Les démarches de carte grise sont réalisées par des professionnels habilités par le Ministère de l'Intérieur (SIV).
+            </p>
+            <p className="text-xs text-muted-foreground text-center mt-2">
+              demarcheenligne.fr est un service privé d'assistance administrative qui collecte vos documents et les transmet à un professionnel habilité afin de réaliser la démarche demandée.
             </p>
           </div>
         </div>
