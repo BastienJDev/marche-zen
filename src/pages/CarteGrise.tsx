@@ -147,6 +147,11 @@ const CarteGrise = () => {
                             <p className="text-foreground">Si vous avez perdu votre carte grise</p>
                             <p className="text-foreground">Nous pouvons réaliser la demande auprès de la préfecture afin que vous receviez une nouvelle carte grise directement à votre domicile.</p>
                             <p className="text-foreground">👉 Vous n'aurez pas à repayer le prix de votre carte grise, seuls les frais de démarche s'appliquent.</p>
+                            <div className="mt-3 p-3 bg-amber-50 border border-amber-200 rounded-lg">
+                              <p className="font-semibold text-foreground">⚠️ Information importante</p>
+                              <p className="text-foreground text-sm mt-1">Ce service concerne uniquement la perte de carte grise.</p>
+                              <p className="text-foreground text-sm mt-1">👉 En cas de vol de carte grise, la démarche n'est pas proposée sur notre site et doit être réalisée directement auprès des services officiels.</p>
+                            </div>
                           </>
                         ) : procedure.title === "Immatriculation provisoire (WW) pour véhicule étranger" ? (
                           <>
