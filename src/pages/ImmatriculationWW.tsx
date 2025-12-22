@@ -88,18 +88,16 @@ const ImmatriculationWW = () => {
                 Immatriculation provisoire (WW)
               </h1>
               <p className="text-muted-foreground mb-4">
-                Vous avez acheté un véhicule à l'étranger et vous souhaitez circuler légalement en France en attendant la carte grise définitive.
+                Voici la liste des documents à nous envoyer pour lancer votre démarche.
               </p>
               <p className="text-muted-foreground mb-4">
-                Nous pouvons vous aider à obtenir une immatriculation provisoire WW, valable jusqu'à 4 mois.
+                Selon votre situation ou l'origine du véhicule, des documents complémentaires peuvent être nécessaires.
               </p>
-              <div className="bg-primary/10 border border-primary/20 rounded-xl p-4 mb-4">
-                <p className="text-foreground">
-                  👉 Cette immatriculation vous permet de rouler légalement pendant que la démarche définitive est en cours.
-                </p>
-              </div>
-              <p className="text-primary font-medium">
-                Veuillez préparer les documents suivants :
+              <p className="text-muted-foreground mb-4">
+                Dans ce cas, nous vous contacterons uniquement si un document manque ou doit être complété.
+              </p>
+              <p className="text-muted-foreground">
+                Après réception de vos documents, nous transmettons votre demande afin qu'elle soit traitée dans les meilleurs délais.
               </p>
             </div>
 
