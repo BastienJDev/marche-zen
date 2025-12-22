@@ -56,6 +56,9 @@ const ChangementAdresseConfirmation = () => {
               <h2 className="text-lg font-semibold text-foreground">
                 Vos coordonnées
               </h2>
+              <p className="text-sm text-muted-foreground">
+                Nous avons besoin de vos coordonnées pour vous contacter rapidement en cas de document manquant ou d'information complémentaire nécessaire au traitement de votre dossier.
+              </p>
               <div>
                 <label className="block text-sm font-medium text-foreground mb-2">
                   Numéro de téléphone
