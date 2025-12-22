@@ -82,6 +82,9 @@ const ChangementAdresseConfirmation = () => {
                   placeholder="votre@email.com"
                   className="w-full px-4 py-3 border border-border rounded-xl bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors"
                 />
+                <p className="text-xs text-muted-foreground mt-2">
+                  Vous recevrez par email la confirmation de votre demande ainsi que le suivi de votre dossier.
+                </p>
               </div>
             </div>
 
