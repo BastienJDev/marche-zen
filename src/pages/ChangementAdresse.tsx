@@ -73,6 +73,12 @@ const ChangementAdresse = () => {
               <p className="text-muted-foreground mb-4">
                 Sans cette démarche, vous risquez de ne pas recevoir vos courriers officiels (amendes, documents administratifs).
               </p>
+              <p className="text-muted-foreground mb-4">
+                Nous vous aidons à changer l'adresse sur votre carte grise.
+              </p>
+              <p className="text-muted-foreground mb-4">
+                Nous transmettons votre dossier à un professionnel habilité afin que votre nouvelle adresse soit enregistrée correctement.
+              </p>
               <p className="text-primary font-medium">
                 Veuillez préparer les documents suivants :
               </p>
