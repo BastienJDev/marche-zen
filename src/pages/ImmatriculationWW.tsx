@@ -17,7 +17,7 @@ const requiredDocuments: DocumentItem[] = [
     Icon: CreditCard,
   },
   {
-    title: "Permis de conduire",
+    title: "Permis de conduire (recto/verso)",
     Icon: CreditCard,
   },
   {
