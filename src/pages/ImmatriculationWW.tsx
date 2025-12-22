@@ -17,6 +17,10 @@ const requiredDocuments: DocumentItem[] = [
     Icon: CreditCard,
   },
   {
+    title: "Permis de conduire",
+    Icon: CreditCard,
+  },
+  {
     title: "Justificatif de domicile (moins de 6 mois)",
     description: "Vous pouvez nous envoyer une Facture EDF, eau, gaz, téléphone ou avis d'imposition.",
     Icon: FileText,
