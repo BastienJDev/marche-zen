@@ -150,6 +150,7 @@ const CarteGrise = () => {
                           </>
                         ) : procedure.title === "Immatriculation provisoire (WW) pour véhicule étranger" ? (
                           <>
+                            <p className="font-semibold text-primary">Coût du service : 79,99 €</p>
                             <p className="text-foreground">Vous avez acheté un véhicule à l'étranger et vous souhaitez circuler légalement en France en attendant la carte grise définitive.</p>
                             <p className="text-foreground">Nous pouvons vous aider à obtenir une immatriculation provisoire WW, valable jusqu'à 4 mois.</p>
                             <p className="text-foreground">👉 Cette immatriculation vous permet de rouler légalement pendant que la démarche définitive est en cours.</p>
