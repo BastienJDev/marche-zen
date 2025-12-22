@@ -31,8 +31,6 @@ const requiredDocuments: DocumentItem[] = [
 const ChangementAdresse = () => {
   const navigate = useNavigate();
   const [uploadedFiles, setUploadedFiles] = useState<File[]>([]);
-  const [phone, setPhone] = useState("");
-  const [email, setEmail] = useState("");
 
   const handleFileUpload = (event: React.ChangeEvent<HTMLInputElement>) => {
     const files = event.target.files;
@@ -47,7 +45,6 @@ const ChangementAdresse = () => {
   };
 
   const hasFiles = uploadedFiles.length > 0;
-  const isFormValid = hasFiles && phone.trim() !== "" && email.trim() !== "";
 
   return (
     <div className="min-h-screen bg-background">
@@ -171,37 +168,6 @@ const ChangementAdresse = () => {
               </div>
             )}
 
-            {/* Contact info */}
-            <div className="mb-6 space-y-4">
-              <h2 className="text-lg font-semibold text-foreground">
-                Vos coordonnées
-              </h2>
-              <div>
-                <label className="block text-sm font-medium text-foreground mb-2">
-                  Numéro de téléphone
-                </label>
-                <input
-                  type="tel"
-                  value={phone}
-                  onChange={(e) => setPhone(e.target.value)}
-                  placeholder="06 12 34 56 78"
-                  className="w-full px-4 py-3 border border-border rounded-xl bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors"
-                />
-              </div>
-              <div>
-                <label className="block text-sm font-medium text-foreground mb-2">
-                  Adresse email
-                </label>
-                <input
-                  type="email"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  placeholder="votre@email.com"
-                  className="w-full px-4 py-3 border border-border rounded-xl bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors"
-                />
-              </div>
-            </div>
-
             {/* Security notice */}
             <div className="p-4 bg-muted/50 rounded-xl mb-8">
               <p className="text-xs text-muted-foreground text-center">
@@ -214,10 +180,10 @@ const ChangementAdresse = () => {
             <div>
               <Button 
                 className="w-full py-6 text-lg"
-                disabled={!isFormValid}
+                disabled={!hasFiles}
                 onClick={() => navigate('/services/carte-grise/changement-adresse/confirmation')}
               >
-                Continuer
+                Envoyer mes documents
               </Button>
               <p className="text-xs text-muted-foreground text-center mt-3">
                 Coût du service : 24,99 €
