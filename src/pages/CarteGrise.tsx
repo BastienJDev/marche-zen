@@ -159,10 +159,9 @@ const CarteGrise = () => {
                           <>
                             <p className="font-semibold text-primary">Coût : 24,99 €</p>
                             <p className="text-foreground font-medium">Vous avez déménagé ?</p>
-                            <p className="text-foreground">Nous vous aidons à changer l'adresse sur votre carte grise.</p>
-                            <p className="text-foreground">Nous transmettons votre dossier à un professionnel habilité afin que votre nouvelle adresse soit enregistrée correctement.</p>
+                            <p className="text-foreground">Il faut changer l'adresse sur votre carte grise.</p>
                             <p className="text-foreground">Le changement d'adresse est obligatoire après un déménagement.</p>
-                            <p className="text-foreground">⚠️ Sans cette démarche, vous risquez de ne pas recevoir vos courriers officiels (amendes, documents administratifs)</p>
+                            <p className="text-foreground">Sans cette démarche, vous risquez de ne pas recevoir vos courriers officiels (amendes, documents administratifs).</p>
                           </>
                         ) : (
                           <>
