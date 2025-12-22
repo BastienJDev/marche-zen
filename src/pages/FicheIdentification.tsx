@@ -87,19 +87,6 @@ const FicheIdentification = () => {
               </p>
             </div>
 
-            {/* Notre rôle */}
-            <div className="mb-8 p-4 bg-card border border-border rounded-xl">
-              <h2 className="text-lg font-semibold text-foreground mb-3">
-                Notre rôle pour cette démarche
-              </h2>
-              <p className="text-muted-foreground mb-2">
-                Vous nous transmettez les documents demandés.
-              </p>
-              <p className="text-muted-foreground">
-                Nous transmettons votre demande afin que la fiche d'identification soit établie, puis nous vous l'envoyons par email.
-              </p>
-            </div>
-
             {/* Section title */}
             <div className="mb-6">
               <h2 className="text-lg font-semibold text-foreground">
