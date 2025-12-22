@@ -154,6 +154,14 @@ const CarteGrise = () => {
                             <p className="text-foreground">Nous pouvons réaliser la demande auprès de la préfecture afin que vous receviez une nouvelle carte grise directement à votre domicile.</p>
                             <p className="text-foreground">👉 Vous n'aurez pas à repayer le prix de votre carte grise, seuls les frais de démarche s'appliquent.</p>
                           </>
+                        ) : procedure.title === "Fiche d'identification" ? (
+                          <>
+                            <p className="font-semibold text-primary">Prix : 99,99 €</p>
+                            <p className="text-foreground">Vous avez perdu la carte grise de votre véhicule et vous avez besoin d'un document officiel pour pouvoir passer le contrôle technique.</p>
+                            <p className="text-foreground">Nous pouvons vous aider à obtenir une fiche d'identification du véhicule.</p>
+                            <p className="text-foreground">👉 Ce document ne remplace pas la carte grise,</p>
+                            <p className="text-foreground">👉 mais il vous permet de présenter le véhicule au contrôle technique en attendant de recevoir une nouvelle carte grise.</p>
+                          </>
                         ) : (
                           <>
                             <p className="font-semibold text-primary">Coût du service : 29,90 €</p>
