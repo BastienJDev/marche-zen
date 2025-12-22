@@ -120,9 +120,6 @@ const DeclarationAchat = () => {
 
             {/* Optional document section */}
             <div className="mb-8">
-              <p className="text-foreground mb-4">
-                Si vous avez ce document, ça pourrait nous servir mais ce n'est pas obligatoire :
-              </p>
               <div className="flex items-start gap-3 p-4 bg-muted/50 border border-border rounded-xl">
                 <div className="w-8 h-8 shrink-0 rounded-full bg-primary/10 flex items-center justify-center">
                   <FileText className="w-4 h-4 text-primary" />
