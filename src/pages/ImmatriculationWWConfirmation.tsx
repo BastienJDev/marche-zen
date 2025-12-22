@@ -80,9 +80,19 @@ const ImmatriculationWWConfirmation = () => {
                       Après vérification de votre dossier, le professionnel habilité vous recontactera pour vous transmettre le lien de paiement correspondant aux taxes de l'immatriculation provisoire WW, fixées par l'administration.
                     </p>
                   </div>
-                </div>
               </div>
             </div>
+            
+            {/* Official fees info - prominent */}
+            <div className="mt-4 p-4 bg-secondary rounded-xl border-2 border-primary/30">
+              <p className="text-foreground font-semibold text-center">
+                Dans la grande majorité des cas, les frais officiels pour une immatriculation provisoire WW sont autour de <span className="text-primary">11 € à 15 €</span>.
+              </p>
+              <p className="text-sm text-muted-foreground text-center mt-2">
+                Si un montant différent s'applique, vous en serez informé avant tout paiement.
+              </p>
+            </div>
+          </div>
 
             {/* Phone and Email section */}
             <div className="space-y-4 p-5 bg-card border border-border rounded-xl mb-6">
