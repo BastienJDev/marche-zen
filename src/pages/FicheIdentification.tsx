@@ -78,8 +78,14 @@ const FicheIdentification = () => {
                 <p className="text-foreground mb-2">
                   👉 Ce document ne remplace pas la carte grise,
                 </p>
-                <p className="text-foreground">
+                <p className="text-foreground mb-3">
                   👉 mais il vous permet de présenter le véhicule au contrôle technique en attendant de recevoir une nouvelle carte grise.
+                </p>
+                <p className="text-foreground mb-2">
+                  La fiche d'identification permet uniquement de passer le contrôle technique.
+                </p>
+                <p className="text-foreground font-medium">
+                  Elle ne permet pas de circuler avec le véhicule.
                 </p>
               </div>
               <p className="text-primary font-medium">
