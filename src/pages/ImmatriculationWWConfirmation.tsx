@@ -38,7 +38,7 @@ const ImmatriculationWWConfirmation = () => {
                 <CheckCircle className="w-8 h-8 text-primary" />
               </div>
               <h1 className="text-2xl md:text-3xl font-bold text-foreground mb-3">
-                Documents reçus
+                Paiement des frais d'accompagnement - 79.99€
               </h1>
               <p className="text-muted-foreground">
                 Vos documents ont bien été enregistrés pour votre demande d'immatriculation provisoire WW.
